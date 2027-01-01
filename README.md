@@ -30,7 +30,7 @@ I build software from the database to the screen, and most of my work lives in t
 
 ### Tech stack
 
-| | |
+| Area | Tools |
 |---|---|
 | **Languages** | <img src="https://skillicons.dev/icons?i=java,go,py,ts,js,cpp" alt="Java, Go, Python, TypeScript, JavaScript, C++"> |
 | **Backend** | <img src="https://skillicons.dev/icons?i=spring,nodejs,express,fastapi,django,kafka" alt="Spring Boot, Node.js, Express, FastAPI, Django, Kafka"> |
