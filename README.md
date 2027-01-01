@@ -43,7 +43,7 @@ I build software from the database to the screen, and most of my work lives in t
 
 | Repository | What it does |
 |---|---|
-| [operator-agent](https://github.com/Kalkidan-Amare/operator-agent) | A small team of agents that sells two software services for one owner, with evals, traces and memory |
+| [operator-agent](https://github.com/Kalkidan-Amare/operator-agent) | A small team of AI agents that runs a simulated sales process for two software services, with evals, traces and memory |
 | [codecoach-app](https://github.com/Kalkidan-Amare/codecoach-app) | Recommends your next 10 Codeforces problems: hard enough to learn from, easy enough to finish |
 | [Intelligent complaint analysis](https://github.com/Kalkidan-Amare/Intelligent_complaint_analysis_for_financial_services) | RAG chatbot that answers questions about customer complaints and shows its sources |
 | [medical-telegram-warehouse](https://github.com/Kalkidan-Amare/medical-telegram-warehouse) | ELT pipeline for medical Telegram channels with dbt, Dagster, YOLOv8 and FastAPI |
