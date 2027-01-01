@@ -17,7 +17,7 @@ I build software from the database to the screen, and most of my work lives in t
 
 - **Full-stack product work** on a SaaS platform: a TypeScript, Express and PostgreSQL API with a React web app
 - **Reliable payment webhooks**: storing every Stripe event, removing duplicates, retrying failures and replaying on demand
-- **Single sign-on**: an OpenID Connect provider for partner apps, with OAuth 2.0, PKCE and multi-factor authentication
+- **Single sign-on**: built an OpenID Connect provider for partner apps, with OAuth 2.0, PKCE and multi-factor authentication
 - **Legacy Java modernization**: a multi-agent LLM workflow for planning, implementation and code review, behind automated quality gates
 - **MSc thesis** in Software Engineering, in its final stage
 
