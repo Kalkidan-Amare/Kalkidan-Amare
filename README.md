@@ -1,34 +1,76 @@
-[![MasterHead](https://user-images.githubusercontent.com/90236635/232446433-d5540fa2-fe28-4bb8-b929-cdb51fe61336.gif)](https://rishavchanda.io)
-<h1 align="center">Hi There👋, I'm Kal</h1>
-<h3 align="center">A passionate backend developer from Ethiopia</h3>
-<img align="right" alt="Coding" width="400" src="https://media.licdn.com/dms/image/D4E12AQGWZAOnLDRaQw/article-cover_image-shrink_600_2000/0/1656679844338?e=2147483647&v=beta&t=LXuiCyZghSphTvRRmE7VHke8tY9dUz1o6NTErlbbItQ">
+<h1 align="center">Kalkidan Amare</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kalkidan-amare&label=Profile%20views&color=0e75b6&style=flat" alt="kalkidan-amare" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kalkidan-amare" alt="kalkidan-amare" /></a> </p>
-
-- 🌱 I’m currently learning **Frontend**
-
-- 💬 Ask me about **backend, APIs and DSA**
-
-- 📫 How to reach me **https://www.linkedin.com/in/kalkidan-amare/**
-
-- ⚡ Fun fact **I love cars and I drive them HARD!!!**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/kalkidan-amare/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kalkidan-amare/" height="30" width="40" /></a>
-<a href="https://instagram.com/zerabim212" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="zerabim212" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/kalkidan_amare" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="kalkidan_amare" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/kalkiadan-amare" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="kalkiadan-amare" height="30" width="40" /></a>
-<a href="https://discord.gg/kalkidanamare" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="kalkidanamare" height="30" width="40" /></a>
+<p align="center">
+  <b>Full-Stack Software Engineer, backend-heavy</b><br>
+  Backend services, web apps and applied AI · Addis Ababa, Ethiopia
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://kalkidan-amare.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/kalkidan-amare"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://kalkidan-amare.vercel.app/#contact"><img src="https://img.shields.io/badge/Contact-334155?style=for-the-badge" alt="Contact"></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kalkidan-amare&show_icons=true&locale=en&layout=compact" alt="kalkidan-amare" /></p>
+I build software from the database to the screen, and most of my work lives in the backend: APIs, payments, event-driven services and the data behind them. I also bring AI into real products, with the checks it needs to be trusted.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kalkidan-amare&show_icons=true&locale=en" alt="kalkidan-amare" /></p>
+### What I'm working on
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kalkidan-amare&" alt="kalkidan-amare" /></p>
+- **Full-stack product work** on a SaaS platform: a TypeScript, Express and PostgreSQL API with a React web app
+- **Reliable payment webhooks**: storing every Stripe event, removing duplicates, retrying failures and replaying on demand
+- **Single sign-on**: built an OpenID Connect provider for partner apps, with OAuth 2.0, PKCE and multi-factor authentication
+- **Legacy Java modernization**: a multi-agent LLM workflow for planning, implementation and code review, behind automated quality gates
+- **MSc thesis** in Software Engineering, in its final stage
+
+### Before that
+
+- **Kifiya Financial Technology**, Software Engineer: Spring Boot, Kafka and Redis microservices for a rural fintech product, including the transaction reporting service
+- **Defense Construction Material Manufacturing Enterprise**, ERP project: maintenance planning and equipment services on a reactive Spring Boot stack
+- **Eskalate**, Software Engineer Intern: led four backend engineers building REST APIs in Go
+- **A2SV**, Competitive Programming Instructor: mentored 37 students in data structures and algorithms
+- **Google Developer Student Clubs**, Mentor and Communication Lead: coding workshops that reached 300+ students
+
+### Tech stack
+
+| Area | Tools |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,go,py,ts,js,cpp" alt="Java, Go, Python, TypeScript, JavaScript, C++"> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=spring,nodejs,express,fastapi,django,kafka" alt="Spring Boot, Node.js, Express, FastAPI, Django, Kafka"> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind" alt="React, Next.js, Redux, Tailwind CSS"> |
+| **Data** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" alt="PostgreSQL, MySQL, MongoDB, Redis"> |
+| **Delivery** | <img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,linux,vercel" alt="Docker, GitHub Actions, NGINX, Linux, Vercel"> |
+| **AI** | LLM agents, RAG, embeddings and vector search, explainable AI |
+
+### Selected repositories
+
+| Repository | What it does |
+|---|---|
+| [operator-agent](https://github.com/Kalkidan-Amare/operator-agent) | A small team of AI agents that runs a simulated sales process for two software services, with evals, traces and memory |
+| [codecoach-app](https://github.com/Kalkidan-Amare/codecoach-app) | Recommends your next 10 Codeforces problems: hard enough to learn from, easy enough to finish |
+| [Intelligent complaint analysis](https://github.com/Kalkidan-Amare/Intelligent_complaint_analysis_for_financial_services) | RAG chatbot that answers questions about customer complaints and shows its sources |
+| [medical-telegram-warehouse](https://github.com/Kalkidan-Amare/medical-telegram-warehouse) | ELT pipeline for medical Telegram channels with dbt, Dagster, YOLOv8 and FastAPI |
+| [Credit risk model](https://github.com/Kalkidan-Amare/Credit_Risk_Probability_Model_for_Alternative_Data) | Credit risk modeling on transaction data, with MLflow tracking and an inference API |
+| [lost_and_found](https://github.com/Kalkidan-Amare/lost_and_found) | Matches lost items with found ones on a university campus, using hybrid scoring |
+
+More, with case studies, on [my portfolio](https://kalkidan-amare.vercel.app/work).
+
+### Research and education
+
+- **Explainable and Ethical AI Credit Scoring**, a paper written in the UNESCO LSUE Global Research Program in Lucerne, 2026
+- **MSc Software Engineering**, Addis Ababa Science and Technology University, finalizing the thesis
+- **BSc Software Engineering**, Addis Ababa Science and Technology University, 2026
+
+### Problem solving
+
+1000+ problems solved on [Codeforces](https://codeforces.com/profile/kalkidan_amare) and [LeetCode](https://leetcode.com/kalkiadan-amare).
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Kalkidan-Amare&theme=transparent&hide_border=true" alt="GitHub contribution streak">
+</p>
+
+### Let's talk
+
+Always up for a good engineering problem, a new product idea or a research question: [LinkedIn](https://www.linkedin.com/in/kalkidan-amare) · [kalkidanamareb@gmail.com](mailto:kalkidanamareb@gmail.com) · [Contact form](https://kalkidan-amare.vercel.app/#contact) · [Instagram](https://www.instagram.com/zerabim212)
+
+⚡ Fun fact: I love cars, and I drive them hard.
+
+<img src="https://komarev.com/ghpvc/?username=kalkidan-amare&label=Profile%20views&color=2563EB&style=flat" alt="Profile views">
