@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-website-nine-green-50.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://kalkidan-amare.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/kalkidan-amare"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://portfolio-website-nine-green-50.vercel.app/#contact"><img src="https://img.shields.io/badge/Contact-334155?style=for-the-badge" alt="Contact"></a>
+  <a href="https://kalkidan-amare.vercel.app/#contact"><img src="https://img.shields.io/badge/Contact-334155?style=for-the-badge" alt="Contact"></a>
 </p>
 
 I build software from the database to the screen, and most of my work lives in the backend: APIs, payments, event-driven services and the data behind them. I also bring AI into real products, with the checks it needs to be trusted.
@@ -50,7 +50,7 @@ I build software from the database to the screen, and most of my work lives in t
 | [Credit risk model](https://github.com/Kalkidan-Amare/Credit_Risk_Probability_Model_for_Alternative_Data) | Credit risk modeling on transaction data, with MLflow tracking and an inference API |
 | [lost_and_found](https://github.com/Kalkidan-Amare/lost_and_found) | Matches lost items with found ones on a university campus, using hybrid scoring |
 
-More, with case studies, on [my portfolio](https://portfolio-website-nine-green-50.vercel.app/work).
+More, with case studies, on [my portfolio](https://kalkidan-amare.vercel.app/work).
 
 ### Research and education
 
@@ -68,7 +68,7 @@ More, with case studies, on [my portfolio](https://portfolio-website-nine-green-
 
 ### Let's talk
 
-Always up for a good engineering problem, a new product idea or a research question: [LinkedIn](https://www.linkedin.com/in/kalkidan-amare) · [Contact form](https://portfolio-website-nine-green-50.vercel.app/#contact) · [Instagram](https://www.instagram.com/zerabim212)
+Always up for a good engineering problem, a new product idea or a research question: [LinkedIn](https://www.linkedin.com/in/kalkidan-amare) · [Contact form](https://kalkidan-amare.vercel.app/#contact) · [Instagram](https://www.instagram.com/zerabim212)
 
 ⚡ Fun fact: I love cars, and I drive them hard.
 
